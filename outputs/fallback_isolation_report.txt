@@ -1,0 +1,3 @@
+rows=4269
+features=11
+isolation_outliers=3343
